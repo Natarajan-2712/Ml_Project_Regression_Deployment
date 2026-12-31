@@ -1,0 +1,151 @@
+match_id,opponent,venue,powerplay_runs,fours,sixes,wickets_lost,total_score
+1,Afghanistan,Away,71,22,11,3,294
+2,Sri Lanka,Away,39,31,15,6,270
+3,Bangladesh,Away,55,19,13,9,247
+4,Afghanistan,Away,65,18,4,7,216
+5,Sri Lanka,Home,37,37,12,2,280
+6,Bangladesh,Home,64,34,9,9,279
+7,West Indies,Away,76,29,8,5,294
+8,Pakistan,Away,72,34,8,8,281
+9,Australia,Home,66,22,9,7,259
+10,Pakistan,Away,71,33,14,7,302
+11,Pakistan,Away,51,19,13,5,248
+12,West Indies,Away,50,26,2,5,215
+13,Afghanistan,Home,38,17,12,2,234
+14,Australia,Home,68,24,6,7,256
+15,New Zealand,Home,49,23,6,4,226
+16,West Indies,Home,74,25,10,5,290
+17,England,Away,56,26,15,3,289
+18,West Indies,Home,76,14,2,8,215
+19,England,Home,41,23,9,10,198
+20,New Zealand,Home,42,36,5,5,250
+21,West Indies,Away,50,25,14,5,245
+22,Pakistan,Home,36,28,8,6,221
+23,South Africa,Home,57,16,13,2,254
+24,Pakistan,Home,64,24,14,8,269
+25,Bangladesh,Home,65,40,3,9,272
+26,Pakistan,Away,44,28,12,6,219
+27,Afghanistan,Away,42,14,13,2,227
+28,New Zealand,Home,60,33,13,5,311
+29,New Zealand,Home,64,34,15,3,338
+30,New Zealand,Away,78,24,12,9,277
+31,Sri Lanka,Home,76,14,13,9,256
+32,New Zealand,Away,52,36,11,5,274
+33,New Zealand,Away,42,20,6,5,195
+34,Afghanistan,Home,46,38,13,9,265
+35,West Indies,Home,75,23,11,2,320
+36,West Indies,Away,55,24,11,9,218
+37,Bangladesh,Away,80,35,15,10,328
+38,Sri Lanka,Home,65,17,12,6,263
+39,South Africa,Away,62,14,6,8,200
+40,Afghanistan,Home,39,34,6,8,219
+41,New Zealand,Away,62,38,6,10,269
+42,England,Away,52,40,4,2,268
+43,West Indies,Home,73,17,3,8,235
+44,England,Home,41,17,12,5,222
+45,West Indies,Away,43,23,12,9,212
+46,Sri Lanka,Home,65,33,4,9,264
+47,England,Away,66,38,7,4,302
+48,Australia,Away,73,36,14,7,325
+49,New Zealand,Home,59,24,13,6,282
+50,Australia,Away,52,38,10,7,281
+51,England,Home,49,20,15,9,234
+52,New Zealand,Home,52,17,6,7,187
+53,Afghanistan,Home,65,25,13,8,283
+54,New Zealand,Home,59,16,15,8,260
+55,West Indies,Home,48,32,10,4,288
+56,Afghanistan,Away,44,40,4,7,245
+57,West Indies,Away,67,16,6,5,217
+58,Sri Lanka,Home,46,17,9,5,228
+59,South Africa,Home,44,18,5,3,210
+60,New Zealand,Away,50,18,3,3,178
+61,Pakistan,Home,74,28,4,5,291
+62,New Zealand,Away,56,29,15,4,277
+63,South Africa,Home,62,39,7,7,279
+64,Pakistan,Home,38,26,10,4,230
+65,Afghanistan,Away,50,39,8,4,300
+66,Australia,Away,69,34,13,5,318
+67,Australia,Away,70,37,3,7,284
+68,England,Home,61,19,5,10,228
+69,Afghanistan,Away,75,26,10,6,311
+70,Bangladesh,Home,48,38,13,5,299
+71,West Indies,Away,42,34,8,4,251
+72,England,Home,38,19,11,6,194
+73,Bangladesh,Home,44,36,13,10,248
+74,South Africa,Home,70,34,11,5,329
+75,New Zealand,Away,76,17,13,4,296
+76,Australia,Home,41,15,15,7,214
+77,Sri Lanka,Away,58,20,5,8,220
+78,West Indies,Away,41,26,8,10,183
+79,Sri Lanka,Away,73,18,5,4,255
+80,England,Away,41,14,7,10,161
+81,New Zealand,Away,64,16,2,9,197
+82,Pakistan,Home,38,22,11,5,237
+83,Afghanistan,Home,68,24,5,5,271
+84,West Indies,Home,76,22,13,4,310
+85,England,Home,68,26,12,4,310
+86,New Zealand,Home,47,33,6,9,219
+87,Afghanistan,Away,73,20,8,4,254
+88,West Indies,Away,49,26,11,6,251
+89,Bangladesh,Home,69,33,7,10,272
+90,Sri Lanka,Away,73,15,4,8,223
+91,Australia,Home,57,39,2,3,269
+92,Bangladesh,Away,63,40,9,2,326
+93,New Zealand,Away,74,21,9,4,276
+94,Australia,Home,43,37,12,9,249
+95,Pakistan,Away,35,20,3,4,151
+96,New Zealand,Home,55,38,2,4,272
+97,Bangladesh,Away,43,31,12,6,262
+98,New Zealand,Away,75,20,12,6,287
+99,Sri Lanka,Home,74,15,13,2,294
+100,West Indies,Home,52,24,2,3,234
+101,Bangladesh,Home,49,34,11,10,261
+102,South Africa,Away,67,20,15,5,251
+103,Sri Lanka,Away,55,27,12,4,274
+104,Sri Lanka,Away,39,17,8,9,174
+105,Australia,Home,65,25,8,6,277
+106,Australia,Away,68,14,7,9,232
+107,Sri Lanka,Away,38,40,2,3,260
+108,South Africa,Away,70,27,12,6,297
+109,Sri Lanka,Home,59,36,9,9,280
+110,Pakistan,Away,72,17,9,8,252
+111,Pakistan,Home,74,18,15,8,276
+112,England,Home,66,18,12,6,266
+113,South Africa,Home,50,29,15,9,272
+114,West Indies,Home,52,37,3,5,288
+115,South Africa,Home,68,30,15,7,310
+116,South Africa,Home,37,27,9,6,222
+117,Sri Lanka,Away,45,39,7,4,273
+118,Afghanistan,Home,58,18,9,3,272
+119,South Africa,Away,78,18,2,6,242
+120,Sri Lanka,Home,69,32,15,4,356
+121,South Africa,Away,72,37,10,6,307
+122,Sri Lanka,Home,43,21,2,8,175
+123,New Zealand,Home,47,21,14,9,225
+124,Sri Lanka,Away,47,28,8,8,231
+125,New Zealand,Home,69,35,3,6,300
+126,Bangladesh,Away,59,21,10,2,251
+127,Afghanistan,Away,44,36,2,3,235
+128,England,Away,69,27,9,8,271
+129,Sri Lanka,Home,64,33,12,7,293
+130,South Africa,Away,76,30,3,9,242
+131,South Africa,Home,60,26,13,6,294
+132,Pakistan,Away,40,28,10,6,234
+133,Australia,Away,75,40,6,4,336
+134,South Africa,Away,43,24,5,2,220
+135,West Indies,Home,37,39,2,3,261
+136,Australia,Home,71,35,4,8,280
+137,South Africa,Home,55,18,5,7,223
+138,Afghanistan,Home,64,37,14,4,328
+139,Afghanistan,Away,40,24,9,5,208
+140,England,Away,68,18,4,7,226
+141,Australia,Home,53,20,12,5,244
+142,Bangladesh,Away,80,17,8,5,281
+143,Australia,Away,64,23,13,4,288
+144,Pakistan,Home,78,17,12,7,270
+145,New Zealand,Away,71,28,15,10,287
+146,West Indies,Away,73,40,11,4,342
+147,Australia,Home,39,40,3,4,265
+148,Sri Lanka,Away,70,39,9,6,309
+149,New Zealand,Away,62,20,7,3,249
+150,England,Away,53,20,13,6,257
